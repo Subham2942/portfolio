@@ -288,15 +288,21 @@ a {
 }
 .project-layout {
   display:grid;
-  grid-template-columns:280px 1fr;
-  gap:90px
+  grid-template-columns:280px minmax(0,1fr);
+  gap:32px clamp(32px,7vw,90px)
+}
+.project-intro {
+  grid-row:span 2;
+  align-self:start;
+  position:sticky;
+  top:110px
 }
 .project-intro .eyebrow {
   color:#aeb5aa
 }
 .project-card {
   background:#242925;
-  min-height:560px;
+  scroll-margin-top:100px;
   padding:36px;
   position:relative;
   overflow:hidden
@@ -323,6 +329,17 @@ a {
   top:1px;
   transform:rotate(-18deg)
 }
+.cineflix:after {
+  content:'';
+  width:.9em;
+  height:.24em;
+  right:-.21em;
+  top:.07em;
+  border-block:.03em dashed var(--ink);
+  background:repeating-linear-gradient(90deg,var(--ink) 0 .025em,transparent .025em .28em);
+  box-shadow:inset 0 0 0 .018em var(--ink);
+  transform:rotate(-42deg)
+}
 .project-number {
   font-family:var(--mono);
   font-size:11px;
@@ -333,11 +350,12 @@ a {
 .project-content {
   position:relative;
   z-index:1;
-  margin-top:145px;
+  margin-top:165px;
   max-width:690px
 }
 .project-topline {
   display:flex;
+  flex-wrap:wrap;
   justify-content:space-between;
   gap:20px;
   font-family:var(--mono);
@@ -375,13 +393,24 @@ a {
   font-size:10px;
   color:#cad1c5
 }
-.project-details {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:28px;
+.project-details,.project-links {
   margin-top:52px;
   padding-top:24px;
   border-top:1px solid #4d574a
+}
+.project-details {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px
+}
+.project-links {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px 28px
+}
+.project-links .text-link {
+  color:var(--lime)
 }
 .project-details strong,.project-details span {
   display:block
@@ -572,11 +601,14 @@ a {
     gap:12px
   }
   .project-intro {
+    position:static;
     margin-bottom:45px
   }
   .project-card {
-    padding:24px;
-    min-height:auto
+    padding:24px
+  }
+  .project-card + .project-card {
+    margin-top:24px
   }
   .project-card:before {
     width:220px;
@@ -586,7 +618,6 @@ a {
   }
   .project-card:after {
     font-size:230px;
-    top:4px
   }
   .project-content {
     margin-top:115px
@@ -601,10 +632,12 @@ a {
   .project-card h3 {
     font-size:34px
   }
+  .project-details,.project-links {
+    margin-top:38px
+  }
   .project-details {
     grid-template-columns:1fr;
-    gap:20px;
-    margin-top:38px
+    gap:20px
   }
   .about-grid .section-heading {
     margin-bottom:55px
