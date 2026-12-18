@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -74,28 +74,30 @@
       <section class="section project-section" id="project">
         <div class="container project-layout">
           <div class="section-heading project-intro"><p class="eyebrow">02 / Selected projects</p><h2>Making the<br /><em>backend tangible.</em></h2><a class="button button-outline" href="https://github.com/Subham2942" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div>
-          <article class="project-card">
-            <div class="project-number">01</div>
-            <div class="project-content"><div class="project-topline"><span class="project-type">Full-stack / AI</span><span class="project-status"><span class="status-dot" aria-hidden="true"></span> Personal project</span></div><h3>Expense Management Platform</h3><p>A microservice-based platform for authentication, user profiles, expense CRUD, and AI-assisted transaction extraction — built to make backend architecture inspectable, not abstract.</p><div class="tag-list"><span>Spring Boot</span><span>Java 21</span><span>MySQL</span><span>Kafka</span><span>Flask</span><span>LangChain</span><span>Docker</span></div><div class="project-details"><div><strong>Architecture</strong><span>3 Spring Boot services<br />+ 1 Flask data service</span></div><div><strong>AI workflow</strong><span>Bank-message text<br />→ structured expenses</span></div><div><strong>Security</strong><span>Spring Security<br />JWT access + refresh</span></div></div></div>
-          </article>
-          <article class="project-card cineflix" id="cineflix">
-            <div class="project-number">02</div>
-            <div class="project-content">
-              <div class="project-topline">
-                <span class="project-type">Full-stack / Semantic search</span>
-                <span class="project-status"><span class="status-dot" aria-hidden="true"></span> Personal project</span>
+          <div class="project-list">
+            <article class="project-card">
+              <div class="project-number">01</div>
+              <div class="project-content"><div class="project-topline"><span class="project-type">Full-stack / AI</span><span class="project-status"><span class="status-dot" aria-hidden="true"></span> Personal project</span></div><h3>Expense Management Platform</h3><p>A microservice-based platform for authentication, user profiles, expense CRUD, and AI-assisted transaction extraction — built to make backend architecture inspectable, not abstract.</p><div class="tag-list"><span>Spring Boot</span><span>Java 21</span><span>MySQL</span><span>Kafka</span><span>Flask</span><span>LangChain</span><span>Docker</span></div><div class="project-details"><div><strong>Architecture</strong><span>3 Spring Boot services<br />+ 1 Flask data service</span></div><div><strong>AI workflow</strong><span>Bank-message text<br />→ structured expenses</span></div><div><strong>Security</strong><span>Spring Security<br />JWT access + refresh</span></div></div></div>
+            </article>
+            <article class="project-card cineflix" id="cineflix">
+              <div class="project-number">02</div>
+              <div class="project-content">
+                <div class="project-topline">
+                  <span class="project-type">Full-stack / Semantic search</span>
+                  <span class="project-status"><span class="status-dot" aria-hidden="true"></span> Personal project</span>
+                </div>
+                <h3>Cineflix</h3>
+                <p>Describe a scene like “a heist inside a dream” and Cineflix finds the five closest matches in a catalog of 400 movies. I built the React interface and a Spring Boot API that compares your query with movie descriptions using vector search.</p>
+                <div class="tag-list">
+                  <span>React</span><span>TypeScript</span><span>Java 21</span><span>Spring Boot</span><span>Spring AI</span><span>Pinecone</span>
+                </div>
+                <div class="project-links">
+                  <a class="text-link" href="https://github.com/Subham2942/Cineflix_frontend" target="_blank" rel="noreferrer">Frontend code <span aria-hidden="true">↗</span></a>
+                  <a class="text-link" href="https://github.com/Subham2942/Cineflix_Server" target="_blank" rel="noreferrer">Backend code <span aria-hidden="true">↗</span></a>
+                </div>
               </div>
-              <h3>Cineflix</h3>
-              <p>Describe a scene like “a heist inside a dream” and Cineflix finds the five closest matches in a catalog of 400 movies. I built the React interface and a Spring Boot API that compares your query with movie descriptions using vector search.</p>
-              <div class="tag-list">
-                <span>React</span><span>TypeScript</span><span>Java 21</span><span>Spring Boot</span><span>Spring AI</span><span>Pinecone</span>
-              </div>
-              <div class="project-links">
-                <a class="text-link" href="https://github.com/Subham2942/Cineflix_frontend" target="_blank" rel="noreferrer">Frontend code <span aria-hidden="true">↗</span></a>
-                <a class="text-link" href="https://github.com/Subham2942/Cineflix_Server" target="_blank" rel="noreferrer">Backend code <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
+            </article>
+          </div>
         </div>
       </section>
 

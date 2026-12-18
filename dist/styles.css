@@ -288,11 +288,11 @@ a {
 }
 .project-layout {
   display:grid;
-  grid-template-columns:280px minmax(0,1fr);
-  gap:32px clamp(32px,7vw,90px)
+  grid-template-columns:280px minmax(0,790px);
+  gap:clamp(32px,7vw,90px);
+  justify-content:space-between
 }
 .project-intro {
-  grid-row:span 2;
   align-self:start;
   position:sticky;
   top:110px
@@ -300,10 +300,16 @@ a {
 .project-intro .eyebrow {
   color:#aeb5aa
 }
+.project-list {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:clamp(24px,3vw,32px)
+}
 .project-card {
+  width:100%;
   background:#242925;
   scroll-margin-top:100px;
-  padding:36px;
+  padding:clamp(24px,3vw,36px);
   position:relative;
   overflow:hidden
 }
@@ -326,7 +332,7 @@ a {
   line-height:.8;
   color:rgba(23,25,24,.76);
   right:-7px;
-  top:1px;
+  top:-30px;
   transform:rotate(-18deg)
 }
 .cineflix:after {
@@ -350,8 +356,7 @@ a {
 .project-content {
   position:relative;
   z-index:1;
-  margin-top:165px;
-  max-width:690px
+  margin-top:165px
 }
 .project-topline {
   display:flex;
@@ -374,11 +379,13 @@ a {
   font-size:clamp(30px,4vw,48px);
   line-height:1.06;
   letter-spacing:-.07em;
+  overflow-wrap:anywhere;
+  text-wrap:balance;
   margin:20px 0
 }
 .project-card p {
   color:#c1c8bd;
-  max-width:570px;
+  text-wrap:pretty;
   margin:0 0 26px
 }
 .tag-list {
@@ -525,6 +532,16 @@ a {
   display:flex;
   gap:25px
 }
+@media (max-width:960px) {
+  .project-layout {
+    grid-template-columns:minmax(0,1fr);
+    max-width:790px;
+    gap:40px
+  }
+  .project-intro {
+    position:static
+  }
+}
 @media (max-width:800px) {
   .container {
     width:min(100% - 40px,600px)
@@ -590,7 +607,7 @@ a {
   .experience-body h3 {
     font-size:21px
   }
-  .project-layout,.education-grid,.about-grid {
+  .education-grid,.about-grid {
     display:block
   }
   .education-grid .section-heading {
@@ -600,16 +617,6 @@ a {
     grid-template-columns:1fr;
     gap:12px
   }
-  .project-intro {
-    position:static;
-    margin-bottom:45px
-  }
-  .project-card {
-    padding:24px
-  }
-  .project-card + .project-card {
-    margin-top:24px
-  }
   .project-card:before {
     width:220px;
     height:220px;
@@ -617,7 +624,7 @@ a {
     top:-80px
   }
   .project-card:after {
-    font-size:230px;
+    font-size:230px
   }
   .project-content {
     margin-top:115px
